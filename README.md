@@ -1,8 +1,10 @@
 ![header](https://capsule-render.vercel.app/api?type=rect&height=100&section=header&color=gradient&text=👋%20Daekeun%20Kim%20(김대근,%20金垈槿)&fontSize=36)
 
-With 23 years of experience, including 20 years specializing in AI/ML, Daekeun has worked across startups, manufacturing, FSI, and cloud, gaining deep expertise in developing and deploying AI/ML products. Daekeun holds 6 first-author patents and have led AI/ML projects that contributed to the mass production of over 20 products. 
+With 23 years of professional experience, including 20 years dedicated to AI/ML, Daekeun has built and deployed AI/ML products across startups, manufacturing, financial services, and cloud computing. He is the lead inventor on six patents and has led AI/ML initiatives that helped bring more than 20 products into mass production.
 
-As an AI/ML technical specialist, Daekeun has led 200+ AI/ML workloads, delivered 100+ seminars as an ML community tech leader, and mentored 20+ ML experts. While his career was deeply rooted in computer vision, his expertise now spans all AI/ML domains including GenAI, with strong focus on AIML infrastructure and fine-tuning/serving. He holds a double major in computer science and mathematics, plus a master's in computer science specializing in machine learning.
+Before moving into cloud computing, Daekeun spent much of his career in AI/ML R&D, building deep hands-on expertise in data science and production AI/ML systems. He has led the delivery of more than 250 AI/ML workloads, delivered over 100 technical seminars, and mentored more than 25 ML professionals. Having worked primarily as an individual contributor, he remains deeply hands-on while leading advanced AI/ML initiatives. His current focus is on model training and serving, AI infrastructure, and multimodal large language model (MLLM) research.
+
+He holds a B.S. with a double major in Computer Science and Mathematics, as well as an M.S. in Computer Science specializing in Machine Learning. Alongside his professional career, he is pursuing a Ph.D. in AI Applications at Korea University’s Department of Computer Science & Engineering. As a member of the Vision & AI Lab under the supervision of Prof. Jungbeom Lee, his research focuses on MLLMs.
 
 [![LinkedIn Badge](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&style=for-the-badge&logoColor=fff&link=https://www.linkedin.com/in/daekeun-kim)](https://www.linkedin.com/in/daekeun-kim) [![HuggingFace Badge](http://img.shields.io/badge/-HuggingFace-343839?style=for-the-badge&logo=huggingface&link=https://huggingface.co/daekeun-ml)](https://huggingface.co/daekeun-ml) [![GitBook Badge](https://img.shields.io/badge/GitBook-3884FF?style=for-the-badge&logo=gitbook&logoColor=fff&link=https://housekdk.gitbook.io)](https://housekdk.gitbook.io)
 
@@ -21,8 +23,9 @@ As an AI/ML technical specialist, Daekeun has led 200+ AI/ML workloads, delivere
 ## 📝 Papers
 
 (\*: Equal contribution)
-
-- Miso Choi<sup>\*</sup>, **Daekeun Kim**<sup>**\***</sup>, Eunji Kim, and Jungbeom Lee (2026). [V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models.](https://arxiv.org/pdf/2610.37019) _NeurIPS 2026_ (accepted).
+- **Daekeun Kim** and Jungbeom Lee (2027). ROCA: Reassigned Class Names Slow Learning from Final Answers More Than from Per-Image Labels. *Under review at CVPR*, 2027.
+- **Daekeun Kim**, Mincheol Kwon, and Jungbeom Lee (2027). The Second-Look Audit: Measuring What a Crop Adds Beyond Showing a Second Image. *Under review at CVPR*, 2027.
+- Miso Choi<sup>\*</sup>, **Daekeun Kim**<sup>**\***</sup>, Eunji Kim, and Jungbeom Lee (2026). [V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models.](https://arxiv.org/pdf/2610.37019) *NeurIPS*, 2026.
 - **Daekeun Kim** (2026). [Naver-News-KO: A Korean News Summarization Dataset for Open-Source Fine-Tuning of Summarization Models.](https://arxiv.org/pdf/2607.20442) arXiv:2607.20442.
 - **Daekeun Kim** (2026). [GLAN-QnA-KR: A Seedless Taxonomy-Driven Korean Instruction Corpus.](https://arxiv.org/pdf/2607.20443) arXiv:2607.20443.
 - **Daekeun Kim** and Youngjoon Choi (2023). [AWS 2nd gen. Inference Accelerator Analysis for Serving High-Performance and Cost-Effective Generative AI Models.](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11487799) _KICS Summer conference,_ 2023.
